@@ -2,7 +2,7 @@ import { profile } from "../data/content";
 
 export default function Footer() {
   return (
-    <footer className="site-footer">
+    <footer className="site-footer" id="contact">
       <div className="wrap">
         <p className="foot-head">Have a bug worth passing along? Or a role worth talking about.</p>
         <div className="foot-links">

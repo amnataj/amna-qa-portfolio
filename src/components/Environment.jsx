@@ -8,7 +8,7 @@ export default function Environment() {
           <span className="index">03</span>
           <h2>Environment</h2>
         </div>
-        <p className="block-head desc">Tools I test with, grouped by what they're for.</p>
+        <p className="block-desc">Tools I test with, grouped by what they're for.</p>
 
         <div className="env-grid">
           {environment.map((g) => (

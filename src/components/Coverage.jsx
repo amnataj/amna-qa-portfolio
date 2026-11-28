@@ -8,7 +8,7 @@ export default function Coverage() {
           <span className="index">04</span>
           <h2>Coverage</h2>
         </div>
-        <p className="block-head desc">Background, briefly.</p>
+        <p className="block-desc">Background, briefly.</p>
 
         {coverage.map((c) => (
           <div className="cov-row" key={c.when}>

@@ -8,7 +8,7 @@ export default function BugLog() {
           <span className="index">02</span>
           <h2>Bug log</h2>
         </div>
-        <p className="block-head desc">A few defects worth showing, not just telling.</p>
+        <p className="block-desc">A few defects worth showing, not just telling.</p>
 
         {bugLog.map((bug) => (
           <article className="bug" key={bug.id}>

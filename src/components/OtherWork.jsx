@@ -8,7 +8,7 @@ export default function OtherWork() {
           <span className="index">—</span>
           <h2>Other work</h2>
         </div>
-        <p className="block-head desc">Not QA, but worth knowing about.</p>
+        <p className="block-desc">Not QA, but worth knowing about.</p>
 
         <div className="other-card">
           <h3>{otherWork.title}</h3>

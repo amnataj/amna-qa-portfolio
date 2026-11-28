@@ -8,7 +8,7 @@ export default function TestCases() {
           <span className="index">01</span>
           <h2>Projects</h2>
         </div>
-        <p className="block-head desc">
+        <p className="block-desc">
           Projects, written up the way I'd log any piece of testing work: what I set out to verify, how, and what came of it.
         </p>
 
@@ -49,7 +49,6 @@ export default function TestCases() {
                     href={tc.link}
                     target="_blank"
                     rel="noreferrer"
-                    style={{ textDecoration: "underline" }}
                   >
                     View on GitHub →
                   </a>
