@@ -168,7 +168,7 @@ export const otherWork = {
 
 export const coverage = [
   {
-    when: "Current role",
+    when: "May 2026 — present",
     what: "QA Trainee, Renegade",
   },
   {
