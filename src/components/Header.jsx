@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { profile } from "../data/content";
 
 const links = [
@@ -8,7 +9,20 @@ const links = [
   { href: "#contact", label: "Contact" },
 ];
 
+const currentTheme = () =>
+  document.documentElement.dataset.theme ||
+  (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+
 export default function Header() {
+  const [theme, setTheme] = useState(currentTheme);
+
+  const toggle = () => {
+    const next = theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem("theme", next); } catch { /* storage unavailable */ }
+    setTheme(next);
+  };
+
   return (
     <header className="site-header">
       <div className="wrap">
@@ -18,7 +32,18 @@ export default function Header() {
             <a key={l.href} href={l.href}>{l.label}</a>
           ))}
         </nav>
-        <span className="status-tag">{profile.statusTag}</span>
+        <div className="header-end">
+          <span className="status-tag">{profile.statusTag}</span>
+          <button
+            type="button"
+            className="theme-toggle"
+            onClick={toggle}
+            aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+            title={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+          >
+            <span aria-hidden="true">{theme === "dark" ? "☀" : "☾"}</span>
+          </button>
+        </div>
       </div>
     </header>
   );

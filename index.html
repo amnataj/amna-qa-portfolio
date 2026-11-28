@@ -6,8 +6,14 @@
     <title>Amna Taj — QA Engineer</title>
     <meta name="description" content="Amna Taj — QA Engineer portfolio: test cases, bug reports, and testing approach." />
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#faf9f6" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#121413" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f7f6fb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0f1020" media="(prefers-color-scheme: dark)" />
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Amna Taj — QA Engineer" />
     <meta property="og:description" content="I find the bugs before your users do. Test cases, bug reports, and testing approach." />
