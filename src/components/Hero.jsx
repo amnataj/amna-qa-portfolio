@@ -1,4 +1,5 @@
 import { hero, profile } from "../data/content";
+import TestRun from "./TestRun";
 
 export default function Hero() {
   return (
@@ -13,6 +14,7 @@ export default function Hero() {
           <a className="btn primary" href="#projects">View projects</a>
           <a className="btn ghost" href="#contact">Get in touch</a>
         </div>
+        <TestRun />
       </div>
     </section>
   );

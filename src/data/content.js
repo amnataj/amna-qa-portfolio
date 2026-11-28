@@ -180,3 +180,14 @@ export const coverage = [
     what: "Database management, Entracloud",
   },
 ];
+
+// Illustrative output for the hero "test run" card. Every line maps to real work above.
+export const testRun = {
+  command: "qa run --portfolio",
+  lines: [
+    { status: "pass", text: "search    boundary + adversarial inputs" },
+    { status: "pass", text: "cart      add / update / remove" },
+    { status: "pass", text: "api       schema + status codes" },
+    { status: "fail", text: "petstore  invalid status filter returns 200  (BUG-004)" },
+  ],
+};
